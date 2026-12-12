@@ -1,0 +1,733 @@
+{
+ "collected_at": "2026-12-12",
+ "notices": [
+  {
+   "board": "학사공지",
+   "id": 111834,
+   "title": "2027학년도 1학기 전과 시행 안내[신청기간:2026.12.14.(월)~ 12.17(목)",
+   "date": "2026.12.10",
+   "url": "https://www.inhatc.ac.kr/bbs/kr/11/111834/artclView.do"
+  },
+  {
+   "board": "학사공지",
+   "id": 111797,
+   "title": "2027-1학기 복학신청 안내",
+   "date": "2026.12.09",
+   "url": "https://www.inhatc.ac.kr/bbs/kr/11/111797/artclView.do"
+  },
+  {
+   "board": "학사공지",
+   "id": 111791,
+   "title": "2027-1학기 휴학신청 안내",
+   "date": "2026.12.09",
+   "url": "https://www.inhatc.ac.kr/bbs/kr/11/111791/artclView.do"
+  },
+  {
+   "board": "학사공지",
+   "id": 111557,
+   "title": "2026년 동계 계절학기 운영 및 일정 안내",
+   "date": "2026.11.30",
+   "url": "https://www.inhatc.ac.kr/bbs/kr/11/111557/artclView.do"
+  },
+  {
+   "board": "학사공지",
+   "id": 96630,
+   "title": "2026년 학생예비군 교육훈련 중요 내용 안내",
+   "date": "2025.02.04",
+   "url": "https://www.inhatc.ac.kr/bbs/kr/11/96630/artclView.do"
+  },
+  {
+   "board": "학사공지",
+   "id": 111556,
+   "title": "[교육과정혁신센터] 2026학년도 전공현장수업 후기 공모전 참가 신청 안내(접수기간 연장)",
+   "date": "2026.11.30",
+   "url": "https://www.inhatc.ac.kr/bbs/kr/11/111556/artclView.do"
+  },
+  {
+   "board": "학사공지",
+   "id": 111546,
+   "title": "2026학년도 2학기 온라인 교과목(교양) 기말평가 안내",
+   "date": "2026.11.30",
+   "url": "https://www.inhatc.ac.kr/bbs/kr/11/111546/artclView.do"
+  },
+  {
+   "board": "학사공지",
+   "id": 111393,
+   "title": "2026학년도 2학기 기말 종합평가 운영 안내",
+   "date": "2026.11.23",
+   "url": "https://www.inhatc.ac.kr/bbs/kr/11/111393/artclView.do"
+  },
+  {
+   "board": "학사공지",
+   "id": 111299,
+   "title": "수능시험일(2026.11.19.(목)) 위급재난문자 발송 및 학사운영 참고 안내",
+   "date": "2026.11.18",
+   "url": "https://www.inhatc.ac.kr/bbs/kr/11/111299/artclView.do"
+  },
+  {
+   "board": "학사공지",
+   "id": 111298,
+   "title": "[교육과정혁신센터] 2026학년도 2학기 교내 토익 경진대회 수상결과 및 응시료 지급 안내",
+   "date": "2026.11.18",
+   "url": "https://www.inhatc.ac.kr/bbs/kr/11/111298/artclView.do"
+  },
+  {
+   "board": "학사공지",
+   "id": 111188,
+   "title": "2026년 동계 계절학기 수요 조사 및 일정 안내",
+   "date": "2026.11.11",
+   "url": "https://www.inhatc.ac.kr/bbs/kr/11/111188/artclView.do"
+  },
+  {
+   "board": "학사공지",
+   "id": 111058,
+   "title": "2026학년도 2학기 성적공시 및 이의신청 안내",
+   "date": "2026.10.29",
+   "url": "https://www.inhatc.ac.kr/bbs/kr/11/111058/artclView.do"
+  },
+  {
+   "board": "학사공지",
+   "id": 111007,
+   "title": "2026학년도 2학기 [어학 스텝업(Step-Up)프로그램] 운영 안내",
+   "date": "2026.10.23",
+   "url": "https://www.inhatc.ac.kr/bbs/kr/11/111007/artclView.do"
+  },
+  {
+   "board": "학사공지",
+   "id": 110922,
+   "title": "[어학능력향상프로그램] 2026학년도 글로벌스피치경진대회 개최 안내",
+   "date": "2026.10.19",
+   "url": "https://www.inhatc.ac.kr/bbs/kr/11/110922/artclView.do"
+  },
+  {
+   "board": "학사공지",
+   "id": 110815,
+   "title": "2026학년도 2학기 온라인 교과목(교양) 중간평가 안내",
+   "date": "2026.10.13",
+   "url": "https://www.inhatc.ac.kr/bbs/kr/11/110815/artclView.do"
+  },
+  {
+   "board": "학사공지",
+   "id": 110770,
+   "title": "[어학능력 향상 프로그램] 2026학년도 2학기 교내 토익 경진대회 시행 안내 (접수기간:",
+   "date": "2026.10.12",
+   "url": "https://www.inhatc.ac.kr/bbs/kr/11/110770/artclView.do"
+  },
+  {
+   "board": "학사공지",
+   "id": 110756,
+   "title": "★기간연장[공학센터] 제10회 인하 창의·융합 캡스톤디자인 경진대회 개최 안내",
+   "date": "2026.10.08",
+   "url": "https://www.inhatc.ac.kr/bbs/kr/11/110756/artclView.do"
+  },
+  {
+   "board": "학사공지",
+   "id": 110595,
+   "title": "2026학년도 2학기 9월 2차 교내(오프라인) 모의토익 시험 안내",
+   "date": "2026.09.23",
+   "url": "https://www.inhatc.ac.kr/bbs/kr/11/110595/artclView.do"
+  },
+  {
+   "board": "학사공지",
+   "id": 110588,
+   "title": "출석인정원 입력 절차 및 출석 인정 사항 안내",
+   "date": "2026.09.22",
+   "url": "https://www.inhatc.ac.kr/bbs/kr/11/110588/artclView.do"
+  },
+  {
+   "board": "학사공지",
+   "id": 110516,
+   "title": "[TOEIC/TOEIC SPEAKING] 응시료 할인 안내",
+   "date": "2026.09.16",
+   "url": "https://www.inhatc.ac.kr/bbs/kr/11/110516/artclView.do"
+  },
+  {
+   "board": "학사공지",
+   "id": 110425,
+   "title": "2026-2학기 등록금 분할납부 안내",
+   "date": "2026.09.10",
+   "url": "https://www.inhatc.ac.kr/bbs/kr/11/110425/artclView.do"
+  },
+  {
+   "board": "장학공지",
+   "id": 109025,
+   "title": "공로장학금 신청 안내",
+   "date": "2026.06.30",
+   "url": "https://www.inhatc.ac.kr/bbs/kr/17/109025/artclView.do"
+  },
+  {
+   "board": "장학공지",
+   "id": 104954,
+   "title": "(재)교외장학재단 추천(총장 직인 날인 요청) 절차 안내",
+   "date": "2026.01.15",
+   "url": "https://www.inhatc.ac.kr/bbs/kr/17/104954/artclView.do"
+  },
+  {
+   "board": "장학공지",
+   "id": 89591,
+   "title": "교외장학재단 추천(총장 직인 날인 요청) 절차 안내",
+   "date": "2024.03.19",
+   "url": "https://www.inhatc.ac.kr/bbs/kr/17/89591/artclView.do"
+  },
+  {
+   "board": "장학공지",
+   "id": 111467,
+   "title": "2027학년도 1학기 농림축산식품부 청년창업농장학금 선발 안내",
+   "date": "2026.11.25",
+   "url": "https://www.inhatc.ac.kr/bbs/kr/17/111467/artclView.do"
+  },
+  {
+   "board": "장학공지",
+   "id": 111404,
+   "title": "2026학년도 2학기 인하사랑 장학금 신청 안내",
+   "date": "2026.11.24",
+   "url": "https://www.inhatc.ac.kr/bbs/kr/17/111404/artclView.do"
+  },
+  {
+   "board": "장학공지",
+   "id": 111394,
+   "title": "2026학년도 2학기 한가족장학금 신청 안내",
+   "date": "2026.11.23",
+   "url": "https://www.inhatc.ac.kr/bbs/kr/17/111394/artclView.do"
+  },
+  {
+   "board": "장학공지",
+   "id": 111345,
+   "title": "2027학년도 1학기 국가근로장학생 1차 신청 안내",
+   "date": "2026.11.20",
+   "url": "https://www.inhatc.ac.kr/bbs/kr/17/111345/artclView.do"
+  },
+  {
+   "board": "장학공지",
+   "id": 111344,
+   "title": "2027학년도 1학기 국가장학금 1차 신청 안내",
+   "date": "2026.11.20",
+   "url": "https://www.inhatc.ac.kr/bbs/kr/17/111344/artclView.do"
+  },
+  {
+   "board": "장학공지",
+   "id": 111339,
+   "title": "[인사학적팀] 국가근로장학생 모집 안내",
+   "date": "2026.11.20",
+   "url": "https://www.inhatc.ac.kr/bbs/kr/17/111339/artclView.do"
+  },
+  {
+   "board": "장학공지",
+   "id": 111179,
+   "title": "한국장학재단 청년지원정보 통합제공 플랫폼 '통학로' 안내",
+   "date": "2026.11.10",
+   "url": "https://www.inhatc.ac.kr/bbs/kr/17/111179/artclView.do"
+  },
+  {
+   "board": "장학공지",
+   "id": 111178,
+   "title": "한국장학재단 학자금 중복지원 방지 사업 안내",
+   "date": "2026.11.10",
+   "url": "https://www.inhatc.ac.kr/bbs/kr/17/111178/artclView.do"
+  },
+  {
+   "board": "장학공지",
+   "id": 111154,
+   "title": "[재안내] 2026년 2학기 교외근로장학생 추가 모집 안내 (청호초중학교 도서관)",
+   "date": "2026.11.06",
+   "url": "https://www.inhatc.ac.kr/bbs/kr/17/111154/artclView.do"
+  },
+  {
+   "board": "장학공지",
+   "id": 111106,
+   "title": "보건실 근로장학생 모집 안내[마감]",
+   "date": "2026.11.03",
+   "url": "https://www.inhatc.ac.kr/bbs/kr/17/111106/artclView.do"
+  },
+  {
+   "board": "장학공지",
+   "id": 111060,
+   "title": "2026년 통영시 저소득 대학생 장학금 지원대상자 선발 안내",
+   "date": "2026.10.29",
+   "url": "https://www.inhatc.ac.kr/bbs/kr/17/111060/artclView.do"
+  },
+  {
+   "board": "장학공지",
+   "id": 111051,
+   "title": "2026년 2학기 선원가족장학사업 장학생 모집 접수기간 연장 안내",
+   "date": "2026.10.28",
+   "url": "https://www.inhatc.ac.kr/bbs/kr/17/111051/artclView.do"
+  },
+  {
+   "board": "장학공지",
+   "id": 110881,
+   "title": "2026학년도 2학기 중소기업취업연계(희망사다리 I 유형) 장학생 선발 평가기준 안내",
+   "date": "2026.10.16",
+   "url": "https://www.inhatc.ac.kr/bbs/kr/17/110881/artclView.do"
+  },
+  {
+   "board": "장학공지",
+   "id": 110879,
+   "title": "2026년 은평구민 장학생 선발 안내",
+   "date": "2026.10.16",
+   "url": "https://www.inhatc.ac.kr/bbs/kr/17/110879/artclView.do"
+  },
+  {
+   "board": "장학공지",
+   "id": 110849,
+   "title": "2026년 2학기 국가근로장학금 일반유형 추가신청기간 운영 안내",
+   "date": "2026.10.14",
+   "url": "https://www.inhatc.ac.kr/bbs/kr/17/110849/artclView.do"
+  },
+  {
+   "board": "장학공지",
+   "id": 110708,
+   "title": "2026년 2학기 교외근로장학생 추가 모집 안내 (청호초중학교 도서관)",
+   "date": "2026.10.02",
+   "url": "https://www.inhatc.ac.kr/bbs/kr/17/110708/artclView.do"
+  },
+  {
+   "board": "장학공지",
+   "id": 110562,
+   "title": "2026년 고속도로 장학생 신청 안내",
+   "date": "2026.09.21",
+   "url": "https://www.inhatc.ac.kr/bbs/kr/17/110562/artclView.do"
+  },
+  {
+   "board": "장학공지",
+   "id": 110559,
+   "title": "2026년도 (재)춘천시민장학재단 봄내장학생 신청 안내",
+   "date": "2026.09.21",
+   "url": "https://www.inhatc.ac.kr/bbs/kr/17/110559/artclView.do"
+  },
+  {
+   "board": "장학공지",
+   "id": 110479,
+   "title": "2026학년도 자격증장학금 신청 일정 안내",
+   "date": "2026.09.14",
+   "url": "https://www.inhatc.ac.kr/bbs/kr/17/110479/artclView.do"
+  },
+  {
+   "board": "장학공지",
+   "id": 110473,
+   "title": "2026년 하반기 대전청년내일재단 인재육성 장학생 선발 안내",
+   "date": "2026.09.14",
+   "url": "https://www.inhatc.ac.kr/bbs/kr/17/110473/artclView.do"
+  },
+  {
+   "board": "일반공지",
+   "id": 111704,
+   "title": "[안내] 교명 변경(안) 재학생 찬반 투표 안내 (12. 7.~12. 20.)",
+   "date": "2026.12.07",
+   "url": "https://www.inhatc.ac.kr/bbs/kr/33/111704/artclView.do"
+  },
+  {
+   "board": "일반공지",
+   "id": 111388,
+   "title": "2026 년 12월 각 군 현역병 모집계획 안내",
+   "date": "2026.11.23",
+   "url": "https://www.inhatc.ac.kr/bbs/kr/33/111388/artclView.do"
+  },
+  {
+   "board": "일반공지",
+   "id": 111833,
+   "title": "동계방학 단축근무에 따른 안내 새글",
+   "date": "2026.12.10",
+   "url": "https://www.inhatc.ac.kr/bbs/kr/33/111833/artclView.do"
+  },
+  {
+   "board": "일반공지",
+   "id": 111827,
+   "title": "2026학년도 동계 방학 중 통학버스 운행 안내 새글",
+   "date": "2026.12.10",
+   "url": "https://www.inhatc.ac.kr/bbs/kr/33/111827/artclView.do"
+  },
+  {
+   "board": "일반공지",
+   "id": 111814,
+   "title": "26학년도 동계 방학 기간 교내 식당 및 카페 운영 안내 새글",
+   "date": "2026.12.09",
+   "url": "https://www.inhatc.ac.kr/bbs/kr/33/111814/artclView.do"
+  },
+  {
+   "board": "일반공지",
+   "id": 111687,
+   "title": "우리 대학 실습실 사고 내용 공표",
+   "date": "2026.12.04",
+   "url": "https://www.inhatc.ac.kr/bbs/kr/33/111687/artclView.do"
+  },
+  {
+   "board": "일반공지",
+   "id": 111676,
+   "title": "2026학년도 제2차 실습실안전관리위원회 회의 결과 안내",
+   "date": "2026.12.04",
+   "url": "https://www.inhatc.ac.kr/bbs/kr/33/111676/artclView.do"
+  },
+  {
+   "board": "일반공지",
+   "id": 111608,
+   "title": "후보 교명 '인하과학기술대학교' 홍보영상 2편 안내",
+   "date": "2026.12.01",
+   "url": "https://www.inhatc.ac.kr/bbs/kr/33/111608/artclView.do"
+  },
+  {
+   "board": "일반공지",
+   "id": 111600,
+   "title": "여러분의 목소리에, 이렇게 답합니다 ― 총장 타운홀 미팅 그 후, 세 번째 편지",
+   "date": "2026.12.01",
+   "url": "https://www.inhatc.ac.kr/bbs/kr/33/111600/artclView.do"
+  },
+  {
+   "board": "일반공지",
+   "id": 111390,
+   "title": "우리 대학 실습실 사고 내용 공표",
+   "date": "2026.11.23",
+   "url": "https://www.inhatc.ac.kr/bbs/kr/33/111390/artclView.do"
+  },
+  {
+   "board": "일반공지",
+   "id": 111364,
+   "title": "교내 분식코너 운영 중지 안내",
+   "date": "2026.11.23",
+   "url": "https://www.inhatc.ac.kr/bbs/kr/33/111364/artclView.do"
+  },
+  {
+   "board": "일반공지",
+   "id": 111327,
+   "title": "「새 이름, 함께 묻고 답하다(총장 타운홀 미팅)」 개최 안내",
+   "date": "2026.11.20",
+   "url": "https://www.inhatc.ac.kr/bbs/kr/33/111327/artclView.do"
+  },
+  {
+   "board": "일반공지",
+   "id": 111305,
+   "title": "후보 교명 '인하과학기술대학교' 홍보영상 안내",
+   "date": "2026.11.19",
+   "url": "https://www.inhatc.ac.kr/bbs/kr/33/111305/artclView.do"
+  },
+  {
+   "board": "일반공지",
+   "id": 111287,
+   "title": "[생활관] 동계 방학기간 생활관생 모집 안내",
+   "date": "2026.11.17",
+   "url": "https://www.inhatc.ac.kr/bbs/kr/33/111287/artclView.do"
+  },
+  {
+   "board": "일반공지",
+   "id": 111266,
+   "title": "우리 대학 실습실 사고 내용 공표",
+   "date": "2026.11.16",
+   "url": "https://www.inhatc.ac.kr/bbs/kr/33/111266/artclView.do"
+  },
+  {
+   "board": "일반공지",
+   "id": 111263,
+   "title": "2학기 학생예비군 기본 / 이월보충훈련 결과 중요내용 안내",
+   "date": "2026.11.16",
+   "url": "https://www.inhatc.ac.kr/bbs/kr/33/111263/artclView.do"
+  },
+  {
+   "board": "일반공지",
+   "id": 111170,
+   "title": "교명 변경 추진을 위한 총장의 두 번째 편지(후보교명)",
+   "date": "2026.11.09",
+   "url": "https://www.inhatc.ac.kr/bbs/kr/33/111170/artclView.do"
+  },
+  {
+   "board": "일반공지",
+   "id": 111063,
+   "title": "2026학년도 제1차 실습실안전관리위원회 회의 결과 안내",
+   "date": "2026.10.30",
+   "url": "https://www.inhatc.ac.kr/bbs/kr/33/111063/artclView.do"
+  },
+  {
+   "board": "일반공지",
+   "id": 111059,
+   "title": "2026학년도 학생 복지 편의시설 만족도 조사 실시 안내",
+   "date": "2026.10.29",
+   "url": "https://www.inhatc.ac.kr/bbs/kr/33/111059/artclView.do"
+  },
+  {
+   "board": "일반공지",
+   "id": 110999,
+   "title": "우리 대학 실습실 사고 내용 공표",
+   "date": "2026.10.23",
+   "url": "https://www.inhatc.ac.kr/bbs/kr/33/110999/artclView.do"
+  },
+  {
+   "board": "행사공지",
+   "id": 111856,
+   "title": "[학생 1-In] 2026년 「인하몬GO 미래 대학 상상 공모전」 개최 안내",
+   "date": "2026.12.11",
+   "url": "https://www.inhatc.ac.kr/bbs/kr/18/111856/artclView.do"
+  },
+  {
+   "board": "행사공지",
+   "id": 111718,
+   "title": "「2026 Digi-STAR in JEJU」프로그램 참가 학생 모집 안내",
+   "date": "2026.12.07",
+   "url": "https://www.inhatc.ac.kr/bbs/kr/18/111718/artclView.do"
+  },
+  {
+   "board": "행사공지",
+   "id": 111816,
+   "title": "[도서관] 「제물포, 대학도서관을 만나다」 오픈라이브러리 프로그램 안내 새글",
+   "date": "2026.12.09",
+   "url": "https://www.inhatc.ac.kr/bbs/kr/18/111816/artclView.do"
+  },
+  {
+   "board": "행사공지",
+   "id": 111679,
+   "title": "2026 동계 WCC GET 올레 PROJECT in JEJU 참가 학생 모집",
+   "date": "2026.12.04",
+   "url": "https://www.inhatc.ac.kr/bbs/kr/18/111679/artclView.do"
+  },
+  {
+   "board": "행사공지",
+   "id": 111635,
+   "title": "[학생상담·인권센터] 과일모찌 좋아하세요?(2차 푸드 힐링 테라피) 안내",
+   "date": "2026.12.03",
+   "url": "https://www.inhatc.ac.kr/bbs/kr/18/111635/artclView.do"
+  },
+  {
+   "board": "행사공지",
+   "id": 111614,
+   "title": "[학생상담·인권센터] 타로로 고민을 풀어봐!(타로와 색채를 활용한 소규모 자기 이해 집단",
+   "date": "2026.12.02",
+   "url": "https://www.inhatc.ac.kr/bbs/kr/18/111614/artclView.do"
+  },
+  {
+   "board": "행사공지",
+   "id": 111611,
+   "title": "[도서관] 2026-2학기 기말고사 간식 배부 이벤트 실시 안내",
+   "date": "2026.12.02",
+   "url": "https://www.inhatc.ac.kr/bbs/kr/18/111611/artclView.do"
+  },
+  {
+   "board": "행사공지",
+   "id": 111337,
+   "title": "후보 교명 릴스콘텐츠 공모전 수상 결과",
+   "date": "2026.11.20",
+   "url": "https://www.inhatc.ac.kr/bbs/kr/18/111337/artclView.do"
+  },
+  {
+   "board": "행사공지",
+   "id": 111310,
+   "title": "[혁신] ESG 실천을 위한 환경보호 및 에너지 절감 캠페인 안내",
+   "date": "2026.11.19",
+   "url": "https://www.inhatc.ac.kr/bbs/kr/18/111310/artclView.do"
+  },
+  {
+   "board": "행사공지",
+   "id": 111283,
+   "title": "[학생상담·인권센터] 나만의 작은 정원 만들기(원예 테라피) 안내",
+   "date": "2026.11.17",
+   "url": "https://www.inhatc.ac.kr/bbs/kr/18/111283/artclView.do"
+  },
+  {
+   "board": "행사공지",
+   "id": 111282,
+   "title": "[국제교류팀] 2026학년도 글로벌 전공역량강화(말레이시아) 프로그램 참가 학생 모집(기간",
+   "date": "2026.11.17",
+   "url": "https://www.inhatc.ac.kr/bbs/kr/18/111282/artclView.do"
+  },
+  {
+   "board": "행사공지",
+   "id": 111277,
+   "title": "[국제교류팀] 2026학년도 글로벌 전공직무연수(일본) 프로그램 참가 학생 모집(기간 연장",
+   "date": "2026.11.17",
+   "url": "https://www.inhatc.ac.kr/bbs/kr/18/111277/artclView.do"
+  },
+  {
+   "board": "행사공지",
+   "id": 111260,
+   "title": "[도서관] 2026학년도 도서관 이용자 만족도 조사 실시",
+   "date": "2026.11.16",
+   "url": "https://www.inhatc.ac.kr/bbs/kr/18/111260/artclView.do"
+  },
+  {
+   "board": "행사공지",
+   "id": 111128,
+   "title": "[학생상담·인권센터] 친밀한 관계 속 폭력예방교육 (가까운 사이, 분명한 경계) 안내",
+   "date": "2026.11.04",
+   "url": "https://www.inhatc.ac.kr/bbs/kr/18/111128/artclView.do"
+  },
+  {
+   "board": "행사공지",
+   "id": 111119,
+   "title": "[학생 2-In] 2026학년도 원격교육 우수사례 공모전 결과 안내",
+   "date": "2026.11.04",
+   "url": "https://www.inhatc.ac.kr/bbs/kr/18/111119/artclView.do"
+  },
+  {
+   "board": "행사공지",
+   "id": 111111,
+   "title": "[보건실] 2026학년도 2학기 금연클리닉 안내",
+   "date": "2026.11.03",
+   "url": "https://www.inhatc.ac.kr/bbs/kr/18/111111/artclView.do"
+  },
+  {
+   "board": "행사공지",
+   "id": 111104,
+   "title": "[학생 2-in] 제27회 교내 독후감 경진대회 개최 안내",
+   "date": "2026.11.03",
+   "url": "https://www.inhatc.ac.kr/bbs/kr/18/111104/artclView.do"
+  },
+  {
+   "board": "행사공지",
+   "id": 111093,
+   "title": "[학생 2-In] 2026학년도 「Shoot! POM 나는 경진대회」안내",
+   "date": "2026.11.02",
+   "url": "https://www.inhatc.ac.kr/bbs/kr/18/111093/artclView.do"
+  },
+  {
+   "board": "행사공지",
+   "id": 111089,
+   "title": "[학생 2-In] 2026학년도 「POM 나는 경진대회」안내",
+   "date": "2026.11.02",
+   "url": "https://www.inhatc.ac.kr/bbs/kr/18/111089/artclView.do"
+  },
+  {
+   "board": "행사공지",
+   "id": 111085,
+   "title": "[학생상담·인권센터] 스트레스 측정하고 맛있는 간식 받아가자!",
+   "date": "2026.11.02",
+   "url": "https://www.inhatc.ac.kr/bbs/kr/18/111085/artclView.do"
+  },
+  {
+   "board": "채용_근로공지",
+   "id": 111825,
+   "title": "건축학과 학과사무실 직원 채용 공고",
+   "date": "2026.12.10",
+   "url": "https://www.inhatc.ac.kr/bbs/kr/19/111825/artclView.do"
+  },
+  {
+   "board": "채용_근로공지",
+   "id": 111824,
+   "title": "창업지원센터 직원 채용 공고",
+   "date": "2026.12.10",
+   "url": "https://www.inhatc.ac.kr/bbs/kr/19/111824/artclView.do"
+  },
+  {
+   "board": "채용_근로공지",
+   "id": 111621,
+   "title": "창업지원센터 단시간 근로자 채용 공고",
+   "date": "2026.12.02",
+   "url": "https://www.inhatc.ac.kr/bbs/kr/19/111621/artclView.do"
+  },
+  {
+   "board": "채용_근로공지",
+   "id": 111620,
+   "title": "지산학협력팀 직원 채용 공고",
+   "date": "2026.12.02",
+   "url": "https://www.inhatc.ac.kr/bbs/kr/19/111620/artclView.do"
+  },
+  {
+   "board": "채용_근로공지",
+   "id": 111826,
+   "title": "[기획홍보팀] 근로장학생 모집 안내 새글",
+   "date": "2026.12.10",
+   "url": "https://www.inhatc.ac.kr/bbs/kr/19/111826/artclView.do"
+  },
+  {
+   "board": "채용_근로공지",
+   "id": 111739,
+   "title": "[시설팀]근로장학생 모집 공고 새글",
+   "date": "2026.12.09",
+   "url": "https://www.inhatc.ac.kr/bbs/kr/19/111739/artclView.do"
+  },
+  {
+   "board": "채용_근로공지",
+   "id": 111728,
+   "title": "[총무팀] 근로장학생 모집 공고 새글",
+   "date": "2026.12.08",
+   "url": "https://www.inhatc.ac.kr/bbs/kr/19/111728/artclView.do"
+  },
+  {
+   "board": "채용_근로공지",
+   "id": 111666,
+   "title": "2027학년도 정년트랙 전임교원 초빙 안내(2차)",
+   "date": "2026.12.04",
+   "url": "https://www.inhatc.ac.kr/bbs/kr/19/111666/artclView.do"
+  },
+  {
+   "board": "채용_근로공지",
+   "id": 111447,
+   "title": "첨단산업 인재양성 부트캠프 사업단 직원 채용 공고",
+   "date": "2026.11.25",
+   "url": "https://www.inhatc.ac.kr/bbs/kr/19/111447/artclView.do"
+  },
+  {
+   "board": "채용_근로공지",
+   "id": 111324,
+   "title": "국제교류팀 직원 채용 공고",
+   "date": "2026.11.20",
+   "url": "https://www.inhatc.ac.kr/bbs/kr/19/111324/artclView.do"
+  },
+  {
+   "board": "채용_근로공지",
+   "id": 111296,
+   "title": "창업지원센터 직원 채용 공고",
+   "date": "2026.11.18",
+   "url": "https://www.inhatc.ac.kr/bbs/kr/19/111296/artclView.do"
+  },
+  {
+   "board": "채용_근로공지",
+   "id": 111295,
+   "title": "청년도약 인재양성 부트캠프 사업단 PM 채용 공고",
+   "date": "2026.11.18",
+   "url": "https://www.inhatc.ac.kr/bbs/kr/19/111295/artclView.do"
+  },
+  {
+   "board": "채용_근로공지",
+   "id": 111262,
+   "title": "공간정보빅데이터학과 학과사무실 직원 채용 공고",
+   "date": "2026.11.16",
+   "url": "https://www.inhatc.ac.kr/bbs/kr/19/111262/artclView.do"
+  },
+  {
+   "board": "채용_근로공지",
+   "id": 111168,
+   "title": "교육과정혁신센터 직원 채용 공고",
+   "date": "2026.11.09",
+   "url": "https://www.inhatc.ac.kr/bbs/kr/19/111168/artclView.do"
+  },
+  {
+   "board": "채용_근로공지",
+   "id": 111167,
+   "title": "스포츠헬스케어학과 학과사무실 직원 채용 공고",
+   "date": "2026.11.09",
+   "url": "https://www.inhatc.ac.kr/bbs/kr/19/111167/artclView.do"
+  },
+  {
+   "board": "채용_근로공지",
+   "id": 111042,
+   "title": "첨단산업 인재양성 부트캠프 사업단 직원 채용 공고",
+   "date": "2026.10.28",
+   "url": "https://www.inhatc.ac.kr/bbs/kr/19/111042/artclView.do"
+  },
+  {
+   "board": "채용_근로공지",
+   "id": 111014,
+   "title": "창업지원센터 직원 채용 공고",
+   "date": "2026.10.26",
+   "url": "https://www.inhatc.ac.kr/bbs/kr/19/111014/artclView.do"
+  },
+  {
+   "board": "채용_근로공지",
+   "id": 110928,
+   "title": "청년도약 인재양성 부트캠프 사업단 직원 채용 공고",
+   "date": "2026.10.20",
+   "url": "https://www.inhatc.ac.kr/bbs/kr/19/110928/artclView.do"
+  },
+  {
+   "board": "채용_근로공지",
+   "id": 110927,
+   "title": "디지털마케팅공학과 학과사무실 직원 채용 공고",
+   "date": "2026.10.20",
+   "url": "https://www.inhatc.ac.kr/bbs/kr/19/110927/artclView.do"
+  },
+  {
+   "board": "채용_근로공지",
+   "id": 110893,
+   "title": "일학습병행공동훈련센터(P-TECH) 근로학생 모집",
+   "date": "2026.10.16",
+   "url": "https://www.inhatc.ac.kr/bbs/kr/19/110893/artclView.do"
+  }
+ ]
+}

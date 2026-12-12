@@ -1,0 +1,17 @@
+# Environment variables (GCP project id)
+.env
+
+# Python
+.venv/
+__pycache__/
+*.pyc
+
+# Chroma vector DB (AI_Agent_Inhatc_RAG.py 실행하면 다시 생성됨)
+data/chroma/
+
+# Local editor / tool settings
+.claude/
+.vscode/
+
+# Report draft
+report/
